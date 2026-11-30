@@ -1,4 +1,7 @@
+import LessonReader from "./component/LessonReader";
+import sampleContentPages from "./data/sampleContentPages";
+
 function App(){
-  return <h1 className="text-3xl font-bold underline">Hello world!</h1>
+ return <LessonReader pages={sampleContentPages} />
 }
 export default App

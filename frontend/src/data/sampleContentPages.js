@@ -7,4 +7,4 @@ const sampleContentPages = [
     {pageId : 6, heading: "Data Structures and Algorithms", bodyText: "Learn about common data structures and algorithms.", sequenceOrder: 6},
 ]
 
-export default sampleContentPages
+export default sampleContentPages   

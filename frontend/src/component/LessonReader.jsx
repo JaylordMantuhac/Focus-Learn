@@ -1,5 +1,14 @@
+import {useState} from "react"
+
 function LessonReader({ pages }) {
-    return <h1 className="text-3xl font-bold underline">Lesson Reader</h1>
+    const [index, setIndex] = useState(0);
+    const page = pages[index]; 
+    return (
+        <div>
+            <h2>{page.heading}</h2>
+            <p>{page.bodyText}</p>
+        </div>
+    );
 }
 
 export default LessonReader

@@ -13,7 +13,7 @@ function App() {
       <main className="flex-1">
         <Routes>
           <Route path="/" element={<Navigate to="/dashboard" />} />
-          <Route path="/dashboard" element={<Dashboard />} />
+          <Route path="/dashboard" element={<Dashboard courses={sampleCourses} pages={sampleContentPages} />} />
           <Route path="/courses" element={<CourseList courses={sampleCourses} />} />
           <Route path="/lesson" element={<LessonReader pages={sampleContentPages} />} />
         </Routes>

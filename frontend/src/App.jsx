@@ -1,4 +1,5 @@
 import { Routes, Route, Navigate } from "react-router-dom";
+import Dashboard from "./component/Dashboard";
 import Sidebar from "./component/Sidebar";
 import LessonReader from "./component/LessonReader";
 import sampleContentPages from "./data/sampleContentPages";
@@ -11,7 +12,8 @@ function App() {
       <Sidebar />
       <main className="flex-1">
         <Routes>
-          <Route path="/" element={<Navigate to="/courses" />} />
+          <Route path="/" element={<Navigate to="/dashboard" />} />
+          <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/courses" element={<CourseList courses={sampleCourses} />} />
           <Route path="/lesson" element={<LessonReader pages={sampleContentPages} />} />
         </Routes>

@@ -32,6 +32,18 @@ const sampleUsers = [
     avatar: "🚀",
     dyslexia: false,
   },
+
+  {
+    userID: 4,
+    username: "lance.rivera",
+    email: "lance.rivera@example.com",
+    role: "STUDENT",
+    createdAt: "2026-02-18",
+    onboardingStage: "setup",
+    age: 21,
+    avatar: "🚀",
+    dyslexia: false,
+  }
 ];
 
 export default sampleUsers;

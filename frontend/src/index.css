@@ -31,11 +31,11 @@
 .focuslearn-app .text-2xl { font-size: calc(1.5rem * var(--fl-font-scale)); }
 .focuslearn-app .text-3xl { font-size: calc(1.875rem * var(--fl-font-scale)); }
 
-.focuslearn-app [class*="bg-[#fffdf5]"],
-.focuslearn-app [class*="bg-[#f4f7ed]"] { background-color: var(--fl-app-bg) !important; }
-.focuslearn-app [class*="bg-white"] { background-color: var(--fl-surface) !important; }
-.focuslearn-app [class*="bg-[#eef6e9]"],
-.focuslearn-app [class*="bg-[#dcebd4]"] { background-color: var(--fl-soft) !important; }
+.focuslearn-app [class~="bg-[#fffdf5]"],
+.focuslearn-app [class~="bg-[#f4f7ed]"] { background-color: var(--fl-app-bg) !important; }
+.focuslearn-app [class~="bg-white"] { background-color: var(--fl-surface) !important; }
+.focuslearn-app [class~="bg-[#eef6e9]"],
+.focuslearn-app [class~="bg-[#dcebd4]"] { background-color: var(--fl-soft) !important; }
 .focuslearn-app [class*="text-[#243324]"] { color: var(--fl-text) !important; }
 .focuslearn-app [class*="text-[#243324]/"] { color: var(--fl-muted) !important; }
 .focuslearn-app [class*="border-[#b7cb9f]"],
@@ -64,6 +64,44 @@
 }
 
 .focuslearn-app[data-theme="dark"] [class*="text-white"] { color: #ffffff !important; }
-.focuslearn-app[data-theme="dark"] [class*="bg-[#26562e]"] { background-color: #2b392b !important; }
-.focuslearn-app[data-theme="dark"] [class*="bg-gray-200"] { background-color: #3b4a3b !important; }
-.focuslearn-app[data-theme="high-contrast"] [class*="bg-[#26562e]"] { background-color: #003d16 !important; }
+.focuslearn-app[data-theme="dark"] [class~="bg-[#26562e]"] { background-color: #2b392b !important; }
+.focuslearn-app[data-theme="dark"] [class~="bg-gray-200"] { background-color: #3b4a3b !important; }
+.focuslearn-app[data-theme="high-contrast"] [class~="bg-[#26562e]"] { background-color: #003d16 !important; }
+
+.focuslearn-sidebar {
+  flex: 0 0 14rem;
+}
+
+.focuslearn-sidebar-link {
+  display: block;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.focuslearn-sidebar-link:hover,
+.focuslearn-sidebar-link:focus-visible {
+  background-color: rgba(255, 255, 255, 0.16);
+}
+
+.focuslearn-sidebar-link[aria-current="page"] {
+  background-color: #ffffff;
+  color: #26562e;
+}
+
+@media (max-width: 767px) {
+  .focuslearn-sidebar {
+    flex-basis: auto;
+    width: 100%;
+  }
+
+  .focuslearn-sidebar-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.35rem;
+  }
+
+  .focuslearn-sidebar-link,
+  .focuslearn-sidebar-logout {
+    min-height: 2.75rem;
+  }
+}

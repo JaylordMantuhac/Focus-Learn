@@ -1,10 +1,10 @@
 const sampleContentPages = [
-    {pageId : 1, heading: "Introduction to Programming", bodyText: "Welcome to the world of programming!", sequenceOrder: 1},
-    {pageId : 2, heading: "Variables and Data Types", bodyText: "Learn about variables and different data types.", sequenceOrder: 2},
-    {pageId : 3, heading: "Control Structures", bodyText: "Explore control structures in programming.", sequenceOrder: 3},
-    {pageId : 4, heading: "Functions and Methods", bodyText: "Understand how to use functions and methods.", sequenceOrder: 4},
-    {pageId : 5, heading: "Object-Oriented Programming", bodyText: "Dive into object-oriented programming concepts.", sequenceOrder: 5},
-    {pageId : 6, heading: "Data Structures and Algorithms", bodyText: "Learn about common data structures and algorithms.", sequenceOrder: 6},
-]
+  { pageId: 1, courseID: 1, moduleID: 1, heading: "Computing in everyday life", bodyText: "Computer science studies how computers use information to solve problems. A map app, for example, compares routes and suggests a way to get somewhere.", example: "In a map app, your starting location is input. The app processes it by comparing routes, then shows a route as output.", sequenceOrder: 1 },
+  { pageId: 2, courseID: 1, moduleID: 2, heading: "What is an algorithm?", bodyText: "An algorithm is a set of steps for solving a problem. To find the largest number in a list, compare each number with the largest one you have seen so far.", example: "Start with 4, replace it with 9, then keep 9 when you compare it with 2.", sequenceOrder: 2 },
+  { pageId: 3, courseID: 1, moduleID: 3, heading: "From steps to a program", bodyText: "A program expresses instructions in a language a computer can run. It can read a list of numbers, find the largest one, and display the result.", example: "For an empty list, a program can display a message saying there is no number to compare.", sequenceOrder: 3 },
+  { pageId: 4, courseID: 2, moduleID: 4, heading: "Start with the goal", bodyText: "Before choosing steps, describe what a successful result looks like. For a study timer, the goal might be to remind you when ten minutes are up.", example: "A useful goal describes something you can observe and test.", sequenceOrder: 1 },
+  { pageId: 5, courseID: 2, moduleID: 5, heading: "Split the task", bodyText: "A smaller task is often easier to work on. A study timer needs to accept a duration, count down, and display a message when time is up.", example: "Test the duration input, countdown, and reminder separately to narrow down a problem.", sequenceOrder: 2 },
+  { pageId: 6, courseID: 3, moduleID: 6, heading: "Make a list", bodyText: "A list keeps items in order. A playlist uses that order to decide which song comes next.", example: "An item's position tells you where it sits in a list and what comes next.", sequenceOrder: 1 },
+];
 
-export default sampleContentPages   
+export default sampleContentPages;

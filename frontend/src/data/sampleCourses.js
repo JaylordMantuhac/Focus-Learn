@@ -1,9 +1,7 @@
 const sampleCourses = [
-    {courseId: 1, courseName: "Introduction to Programming", description: "Learn the basics of programming."},
-    {courseId: 2, courseName: "Advanced JavaScript", description: "Deep dive into JavaScript."},
-    {courseId: 3, courseName: "Web Development", description: "Learn how to build websites."},
-    {courseId: 4, courseName: "Data Science", description: "Explore data analysis and machine learning."},
-    {courseId: 5, courseName: "Mobile App Development", description: "Create mobile applications for iOS and Android."},
+  { courseId: 1, courseName: "Introduction to Computer Science", description: "See how computers use information and follow instructions.", lessonCount: 3 },
+  { courseId: 2, courseName: "Break Down a Problem", description: "Turn a big task into smaller steps you can test.", lessonCount: 2 },
+  { courseId: 3, courseName: "Organize Data", description: "Explore lists, queues, and ways to look things up.", lessonCount: 1 },
 ];
 
 export default sampleCourses;   

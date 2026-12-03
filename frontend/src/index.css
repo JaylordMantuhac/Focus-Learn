@@ -1,2 +1,69 @@
 @import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
+
+.focuslearn-app {
+  --fl-app-bg: #fffdf5;
+  --fl-surface: #ffffff;
+  --fl-soft: #eef6e9;
+  --fl-text: #243324;
+  --fl-muted: #5d6b5b;
+  --fl-border: #b7cb9f;
+  --fl-accent: #26562e;
+  min-height: 100vh;
+  background: var(--fl-app-bg);
+  color: var(--fl-text);
+  font-family: var(--fl-font-family), "Fredoka", system-ui, sans-serif;
+  letter-spacing: var(--fl-letter-spacing);
+  line-height: var(--fl-line-spacing);
+}
+
+.focuslearn-app * {
+  font-family: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+}
+
+.focuslearn-app .text-xs { font-size: calc(0.75rem * var(--fl-font-scale)); }
+.focuslearn-app .text-sm { font-size: calc(0.875rem * var(--fl-font-scale)); }
+.focuslearn-app .text-base { font-size: calc(1rem * var(--fl-font-scale)); }
+.focuslearn-app .text-lg { font-size: calc(1.125rem * var(--fl-font-scale)); }
+.focuslearn-app .text-xl { font-size: calc(1.25rem * var(--fl-font-scale)); }
+.focuslearn-app .text-2xl { font-size: calc(1.5rem * var(--fl-font-scale)); }
+.focuslearn-app .text-3xl { font-size: calc(1.875rem * var(--fl-font-scale)); }
+
+.focuslearn-app [class*="bg-[#fffdf5]"],
+.focuslearn-app [class*="bg-[#f4f7ed]"] { background-color: var(--fl-app-bg) !important; }
+.focuslearn-app [class*="bg-white"] { background-color: var(--fl-surface) !important; }
+.focuslearn-app [class*="bg-[#eef6e9]"],
+.focuslearn-app [class*="bg-[#dcebd4]"] { background-color: var(--fl-soft) !important; }
+.focuslearn-app [class*="text-[#243324]"] { color: var(--fl-text) !important; }
+.focuslearn-app [class*="text-[#243324]/"] { color: var(--fl-muted) !important; }
+.focuslearn-app [class*="border-[#b7cb9f]"],
+.focuslearn-app [class*="border-[#243324]"] { border-color: var(--fl-border) !important; }
+.focuslearn-app [class*="text-[#26562e]"] { color: var(--fl-accent) !important; }
+.focuslearn-app [class*="accent-[#26562e]"] { accent-color: var(--fl-accent) !important; }
+
+.focuslearn-app[data-theme="dark"] {
+  --fl-app-bg: #182019;
+  --fl-surface: #222d23;
+  --fl-soft: #2b392b;
+  --fl-text: #ecf3e8;
+  --fl-muted: #c1d0bd;
+  --fl-border: #5d735d;
+  --fl-accent: #b7e4b0;
+}
+
+.focuslearn-app[data-theme="high-contrast"] {
+  --fl-app-bg: #000000;
+  --fl-surface: #ffffff;
+  --fl-soft: #fff3a6;
+  --fl-text: #000000;
+  --fl-muted: #1f1f1f;
+  --fl-border: #000000;
+  --fl-accent: #003d16;
+}
+
+.focuslearn-app[data-theme="dark"] [class*="text-white"] { color: #ffffff !important; }
+.focuslearn-app[data-theme="dark"] [class*="bg-[#26562e]"] { background-color: #2b392b !important; }
+.focuslearn-app[data-theme="dark"] [class*="bg-gray-200"] { background-color: #3b4a3b !important; }
+.focuslearn-app[data-theme="high-contrast"] [class*="bg-[#26562e]"] { background-color: #003d16 !important; }
